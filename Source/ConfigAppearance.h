@@ -41,6 +41,13 @@ enum color_items_t {
 	COLOR_ITEM_COUNT,
 };
 
+enum winstyles_t {
+	WINSTYLE_CLASSIC,
+	WINSTYLE_DARK,
+	WINSTYLE_LIGHT,
+	WINSTYLE_COUNT,
+};
+
 #include "ColorScheme.h"
 
 // CConfigAppearance dialog
@@ -71,6 +78,8 @@ protected:
 
 	static const char SETTING_SEPARATOR[];		// // // 050B
 	static const char HEX_PREFIX[];		// // // 050B
+
+	static const TCHAR *WIN_STYLES[];
 
 protected:
 	void SelectColorScheme(const COLOR_SCHEME *pColorScheme);
