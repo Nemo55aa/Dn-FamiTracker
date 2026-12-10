@@ -6,11 +6,11 @@ Written by D.P.C.M.
 
 Version 0.5.3.9
 
-Last updated: 2026-09-27
+Last updated: 2026-12-08
 
 ---
 
-## Unreleased - 2026-09-27
+## Unreleased - 2026-12-08
 
 ### Breaking changes
 
@@ -19,6 +19,7 @@ Last updated: 2026-09-27
 ### Important changes
 
 - Update MMC5, VRC6, and S5B emulation cores (@eulyderg #417)
+- Add LLM / AI usage policy (@Gumball2415 #435)
 
 ### Improvements
 
@@ -41,6 +42,12 @@ Last updated: 2026-09-27
 - Miscellaneous code documentation and minor cleanup (@eulyderg #417)
 - CSoundChip now reports the channel count and initial channel of the chip (@eulyderg #417)
 - Sync CMake source list with the VS project after #417, and add `/utf-8` and `/MP` for MSVC (@Nemo55aa #427)
+- Update Microsoft GSL to v4.2.2 (@Gumball2415 #434)
+- Update MSVC platform toolset to v145 (@Gumball2415 #434)
+- Build CC65 binaries with msbuild instead of MSYS2 (@Gumball2415 #434)
+- Update all workflow actions (@Gumball2415 #434 #411)
+- Refactor CC65 binary caching (@Gumball2415 #434)
+- Fix file and document links in GitHub Markdown docs (@Gumball2415 #435)
 
 
 
